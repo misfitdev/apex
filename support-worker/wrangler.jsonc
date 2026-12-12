@@ -1,0 +1,22 @@
+{
+  "name": "misfit-app-support",
+  "main": "index.js",
+  "compatibility_date": "2026-12-11",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },
+  "vars": {
+    "SUPPORT_ORIGIN": "https://misfit.dev",
+    "SUPPORT_SENDER": "app-support-form@misfit.dev"
+  },
+  "send_email": [
+    { "name": "EMAIL", "allowed_sender_addresses": ["app-support-form@misfit.dev"] }
+  ],
+  "ratelimits": [
+    {
+      "name": "SUPPORT_RATE_LIMIT",
+      "namespace_id": "1870314",
+      "simple": { "limit": 5, "period": 60 }
+    }
+  ]
+}

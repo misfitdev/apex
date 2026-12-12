@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T03:52:26Z",
+  "title": "Design System for Misfit Development",
+  "extensions": {
+    "colorMeta": {
+      "link": {
+        "role": "primary",
+        "displayName": "Indigo Link",
+        "tonalRamp": [
+          "oklch(15% 0.050 273.5)",
+          "oklch(26% 0.100 273.5)",
+          "oklch(37% 0.140 273.5)",
+          "oklch(49% 0.172 273.5)",
+          "oklch(61% 0.170 273.5)",
+          "oklch(73% 0.130 273.5)",
+          "oklch(84% 0.090 273.5)",
+          "oklch(95% 0.022 273.5)"
+        ]
+      },
+      "panel": {
+        "role": "primary",
+        "displayName": "Indigo Panel",
+        "tonalRamp": [
+          "oklch(15% 0.036 276.1)",
+          "oklch(26% 0.073 276.1)",
+          "oklch(37% 0.095 276.1)",
+          "oklch(49% 0.112 276.1)",
+          "oklch(61% 0.112 276.1)",
+          "oklch(73% 0.090 276.1)",
+          "oklch(84% 0.062 276.1)",
+          "oklch(95% 0.022 276.1)"
+        ]
+      },
+      "panel-ink": {
+        "role": "primary",
+        "displayName": "Panel Ink",
+        "tonalRamp": [
+          "oklch(15% 0.005 286.1)",
+          "oklch(26% 0.010 286.1)",
+          "oklch(37% 0.012 286.1)",
+          "oklch(49% 0.015 286.1)",
+          "oklch(61% 0.015 286.1)",
+          "oklch(73% 0.012 286.1)",
+          "oklch(84% 0.008 286.1)",
+          "oklch(95% 0.004 286.1)"
+        ]
+      },
+      "panel-copy": {
+        "role": "primary",
+        "displayName": "Pale Periwinkle",
+        "tonalRamp": [
+          "oklch(15% 0.013 278.1)",
+          "oklch(26% 0.027 278.1)",
+          "oklch(37% 0.035 278.1)",
+          "oklch(49% 0.041 278.1)",
+          "oklch(61% 0.041 278.1)",
+          "oklch(73% 0.033 278.1)",
+          "oklch(84% 0.023 278.1)",
+          "oklch(95% 0.012 278.1)"
+        ]
+      },
+      "motif-band": {
+        "role": "decorative",
+        "meaning": "Tone-on-tone cropped band at the right edge of the apex banner."
+      },
+      "page": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "tonalRamp": [
+          "oklch(15% 0.003 279.7)",
+          "oklch(26% 0.006 279.7)",
+          "oklch(37% 0.008 279.7)",
+          "oklch(49% 0.009 279.7)",
+          "oklch(61% 0.009 279.7)",
+          "oklch(73% 0.007 279.7)",
+          "oklch(84% 0.005 279.7)",
+          "oklch(95% 0.003 279.7)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Navy Ink",
+        "tonalRamp": [
+          "oklch(15% 0.020 276.1)",
+          "oklch(26% 0.040 276.1)",
+          "oklch(37% 0.052 276.1)",
+          "oklch(49% 0.062 276.1)",
+          "oklch(61% 0.062 276.1)",
+          "oklch(73% 0.049 276.1)",
+          "oklch(84% 0.034 276.1)",
+          "oklch(95% 0.018 276.1)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "tonalRamp": [
+          "oklch(15% 0.014 274.9)",
+          "oklch(26% 0.029 274.9)",
+          "oklch(37% 0.038 274.9)",
+          "oklch(49% 0.044 274.9)",
+          "oklch(61% 0.044 274.9)",
+          "oklch(73% 0.035 274.9)",
+          "oklch(84% 0.024 274.9)",
+          "oklch(95% 0.013 274.9)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Pale Rule",
+        "tonalRamp": [
+          "oklch(15% 0.010 277.5)",
+          "oklch(26% 0.020 277.5)",
+          "oklch(37% 0.026 277.5)",
+          "oklch(49% 0.031 277.5)",
+          "oklch(61% 0.031 277.5)",
+          "oklch(73% 0.025 277.5)",
+          "oklch(84% 0.017 277.5)",
+          "oklch(95% 0.009 277.5)"
+        ]
+      },
+      "flyer-paper": {
+        "role": "primary",
+        "displayName": "Gray Photocopy Paper"
+      },
+      "flyer-cutout": {
+        "role": "neutral",
+        "displayName": "Light Gray Cutout"
+      },
+      "flyer-ink": {
+        "role": "neutral",
+        "displayName": "Flyer Ink"
+      },
+      "flyer-pink": {
+        "role": "decorative",
+        "displayName": "Pink Title Scrap"
+      },
+      "flyer-clipping": {
+        "role": "neutral",
+        "displayName": "Clipping Paper"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Banner heading."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Article title."
+      },
+      "title": {
+        "displayName": "Section title",
+        "purpose": "Index and article section headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Index copy and list descriptions."
+      },
+      "article": {
+        "displayName": "Article body",
+        "purpose": "Long-form reading copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navigation, dates, and footer text."
+      },
+      "flyerTitle": {
+        "displayName": "Flyer Title",
+        "purpose": "Distressed project headliners."
+      },
+      "flyerMarker": {
+        "displayName": "Flyer Marker",
+        "purpose": "Handwritten headline and accent lettering."
+      },
+      "flyerPen": {
+        "displayName": "Ballpoint Handwriting",
+        "purpose": "Flyer notes, descriptions, and small links."
+      }
+    },
+    "breakpoints": [
+      {
+        "name": "stacked-index",
+        "value": "42rem"
+      },
+      {
+        "name": "compact-banner",
+        "value": "30rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Masthead",
+      "kind": "nav",
+      "refersTo": "masthead",
+      "description": "Linked publisher identity and section navigation.",
+      "html": "<header class=\"ds-masthead\"><a class=\"ds-wordmark\" href=\"./\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"32\" height=\"32\" aria-hidden=\"true\" viewBox=\"0 0 32 32\"><rect width=\"32\" height=\"32\" rx=\"6\" fill=\"#222465\"/><path d=\"M7 23V10h3.2l5.8 7 5.8-7H25v5.3l-4 3.2V16l-5 6-5-6v7zM21 21l4-3.2V23h-4z\" fill=\"#dce1ff\"/></svg>Misfit Development</a><nav aria-label=\"Main\"><a href=\"#work\">Public work</a><a href=\"https://blog.misfit.dev/\">Notes</a></nav></header>",
+      "css": ".ds-masthead { color: var(--ink, #1d2142); font: 1rem/1.6 system-ui, sans-serif; } .ds-masthead { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.65rem 1.5rem; } .ds-masthead { min-height: 5.25rem; padding-block: 0.875rem; } .ds-masthead a { color: var(--link, #3035a2); text-decoration-thickness: 1px; text-underline-offset: 0.22em; } .ds-masthead a:hover { text-decoration-thickness: 2px; } .ds-masthead a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; } .ds-masthead .ds-wordmark { display: inline-flex; align-items: center; gap: 0.65rem; color: var(--ink, #1d2142); font-weight: 700; letter-spacing: -0.02em; text-decoration: none; } .ds-masthead .ds-wordmark:hover { text-decoration: underline; } .ds-masthead nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1.5rem; } .ds-masthead nav a { display: inline-block; padding-block: 0.35rem; color: var(--ink, #1d2142); font-size: 0.9375rem; }"
+    },
+    {
+      "name": "Banner",
+      "kind": "custom",
+      "refersTo": "banner",
+      "description": "Publication title and introduction with a clipped geometric motif.",
+      "html": "<div class=\"ds-banner\"><h1>Misfit<br> Development</h1><p>Software projects and occasional writing.</p></div>",
+      "css": ".ds-banner {\n  position: relative;\n  isolation: isolate;\n  overflow: hidden;\n  padding: clamp(2rem, 6vw, 4.5rem);\n  background: var(--panel, #222465);\n  color: var(--panel-ink, #f4f4ff);\n}\n\n.ds-banner h1 {\n  margin: 0;\n  font: 800 clamp(2.35rem, 8.15vw, 6rem) / 0.92 var(--display, \"Bricolage Grotesque\", system-ui, sans-serif);\n  letter-spacing: -0.04em;\n}\n\n.ds-banner p {\n  margin: 1.45rem 0 0;\n  color: var(--panel-copy, #dce1ff);\n  font-size: clamp(1rem, 1.5vw, 1.2rem);\n}\n\n.ds-banner::after {\n  position: absolute;\n  z-index: -1;\n  inset: 0 0 0 auto;\n  width: 25%;\n  background: #454a95;\n  clip-path: polygon(65% 0, 100% 0, 68% 47%, 100% 88%, 100% 100%, 81% 100%, 31% 49%);\n  content: \"\";\n}\n\n"
+    },
+    {
+      "name": "Notes Link",
+      "kind": "custom",
+      "refersTo": "notes-link",
+      "description": "Homepage section linking to the independent Notes archive.",
+      "html": "<section class=\"ds-notes\"><h2>Notes</h2><p>Things I tried, things I learned, and the occasional bad idea.</p><a href=\"https://blog.misfit.dev/\">Read the notes</a></section>",
+      "css": ".ds-notes { color: var(--ink, #1d2142); font: 1rem/1.6 system-ui, sans-serif; } .ds-notes h2 { margin: 0 0 0.7rem; font: 750 1.65rem / 1.2 var(--display, \"Bricolage Grotesque\", system-ui, sans-serif); letter-spacing: -0.02em; } .ds-notes h2 { padding-bottom: 0.7rem; border-bottom: 1px solid var(--rule, #cdd1e7); } .ds-notes p { margin-block: 1.35rem 0.65rem; color: var(--muted, #555b76); }.ds-notes a { color: var(--link, #3035a2); }"
+    },
+    {
+      "name": "Index List",
+      "kind": "custom",
+      "refersTo": "index-list",
+      "description": "Titled list with underlined entry links, muted summaries, and horizontal rules.",
+      "html": "<section class=\"ds-index-list\"><h2>Public work</h2><ul><li><a href=\"https://github.com/misfitdev/daisy\">Daisy</a><p>Share a keyboard, mouse, trackpad, and clipboard across Macs.</p></li><li><a href=\"https://github.com/misfitdev/gws-floci\">GWS Floci</a><p>A Google Workspace emulator for local development and testing.</p></li></ul></section>",
+      "css": ".ds-index-list { color: var(--ink, #1d2142); font: 1rem/1.6 system-ui, sans-serif; } .ds-index-list h2 { margin: 0 0 0.7rem; font: 750 1.65rem / 1.2 var(--display, \"Bricolage Grotesque\", system-ui, sans-serif); letter-spacing: -0.02em; } .ds-index-list h2 { padding-bottom: 0.7rem; border-bottom: 1px solid var(--rule, #cdd1e7); } .ds-index-list ul { margin: 0; padding: 0; list-style: none; } .ds-index-list li { padding-block: 0.65rem 0.8rem; } .ds-index-list li + li { border-top: 1px solid var(--rule, #cdd1e7); } .ds-index-list a { color: var(--link, #3035a2); text-decoration-thickness: 1px; text-underline-offset: 0.22em; } .ds-index-list a:hover { text-decoration-thickness: 2px; } .ds-index-list a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; } .ds-index-list a { font-weight: 700; } .ds-index-list p { margin: 0.15rem 0 0; color: var(--muted, #555b76); }"
+    },
+    {
+      "name": "Article Heading",
+      "kind": "custom",
+      "refersTo": "article-heading",
+      "description": "A tabular date above the headline in the article reading column.",
+      "html": "<article class=\"ds-article\"><header><time datetime=\"2025-08-12\">August 12, 2025</time><h1>The CI Arcade</h1></header></article>",
+      "css": ".ds-article { max-width: 68ch; color: var(--ink, #1d2142); font: 1.0625rem/1.75 system-ui, sans-serif; } .ds-article header { padding-bottom: 1.5rem; border-bottom: 1px solid var(--rule, #cdd1e7); } .ds-article h1 { margin: 0.4rem 0 0; font: 800 clamp(2.4rem, 6vw, 4.5rem)/1.02 var(--display, \"Bricolage Grotesque\", system-ui, sans-serif); letter-spacing: -0.04em; } .ds-article time { color: var(--muted, #555b76); font-size: 0.9375rem; font-variant-numeric: tabular-nums; }"
+    },
+    {
+      "name": "Site Footer",
+      "kind": "custom",
+      "refersTo": "site-footer",
+      "description": "A rule above the publisher name and external link.",
+      "html": "<footer class=\"ds-footer\"><span>Misfit Development</span><a href=\"https://github.com/misfitdev\">GitHub</a></footer>",
+      "css": ".ds-footer { font-family: system-ui, sans-serif; line-height: 1.6; } .ds-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.65rem 1.5rem; } .ds-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.65rem 1.5rem; } .ds-footer a { color: var(--link, #3035a2); text-decoration-thickness: 1px; text-underline-offset: 0.22em; } .ds-footer a:hover { text-decoration-thickness: 2px; } .ds-footer a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Shared editorial identity",
+    "overview": "The homepage presents the project lineup as a gray photocopied gig flyer with marker lettering and cutout graphics. Notes and utility pages use the quieter indigo editorial palette.",
+    "keyCharacteristics": [
+      "Gray paper, black ink, a pink title scrap, and irregularly pasted pieces on the homepage.",
+      "Cool paper and dark indigo with system dark-mode counterparts.",
+      "An emphatic display face paired with system text at reading sizes.",
+      "Underlined links, thin rules, and open lists."
+    ],
+    "dos": [
+      "Do keep text links underlined and strengthen the underline on hover.",
+      "Do show a 2px keyboard focus outline with a 4px offset."
+    ],
+    "donts": [
+      "Don't place copy over the cropped motif.",
+      "Don't add shadows or frames to index rows."
+    ]
+  }
+}

@@ -1,0 +1,63 @@
+.article {
+  max-width: 68ch;
+  padding-block: clamp(2rem, 6vw, 4rem);
+}
+
+.article h1 {
+  font-size: clamp(2.4rem, 6vw, 4.5rem);
+  line-height: 1.04;
+  margin-bottom: 1.5rem;
+}
+
+.support-form {
+  max-width: 34rem;
+}
+
+.support-form fieldset {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.support-form label {
+  font-weight: 700;
+}
+
+.support-form input,
+.support-form textarea,
+.support-form button {
+  padding: 0.6rem 0.8rem;
+  font: inherit;
+}
+
+.support-form input,
+.support-form textarea {
+  margin-bottom: 0.65rem;
+  border: 1px solid var(--muted);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.support-form textarea {
+  resize: vertical;
+}
+
+.support-form button {
+  justify-self: start;
+  border: 1px solid transparent;
+  background: var(--link);
+  color: var(--button-ink);
+  font-weight: 700;
+}
+
+.support-form button:enabled {
+  cursor: pointer;
+}
+
+.support-form :is(input, textarea, button):focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 4px;
+}

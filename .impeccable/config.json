@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "public/index.html"
+        ],
+        "createdAt": "2026-12-04T17:41:26.588Z",
+        "reason": "Agent reviewed the desktop and mobile renders. The flagged project row already has 0.65rem of padding above the text and 0.8rem below, with a horizontal divider between rows."
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "public/index.html"
+        ],
+        "createdAt": "2026-12-12T04:45:44.503Z",
+        "reason": "Agent verified the rendered homepage: the source scan resolves the dark wall behind the pseudo-element paper. The intro and lineup heading use #161513 over textured #faf4e9 paper with at least 14.17:1 contrast, and the live-page scan reports no low-contrast findings."
+      }
+    ]
+  }
+}

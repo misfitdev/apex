@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support · Misfit Development</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/app-pages.css">
+  <script src="../assets/support.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead shell">
+    <a class="wordmark" href="../">
+      Misfit Development
+    </a>
+    <nav aria-label="Main"><a href="../privacy/">Privacy policy</a></nav>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+    <article class="article">
+      <h1>Support</h1>
+      <p>Tell us which app or game you’re using and how we can help. If something broke, tell us what you were doing just before it happened.</p>
+      <p id="support-note">Please leave out passwords, payment details, and anything sensitive.</p>
+      <form class="support-form" method="post" data-endpoint="" aria-describedby="support-note">
+        <fieldset disabled>
+          <label for="app">App or game</label>
+          <input id="app" name="app" maxlength="120" required>
+          <label for="email">Your email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          <label for="message">How can we help?</label>
+          <textarea id="message" name="message" rows="7" maxlength="4000" required></textarea>
+          <div hidden>
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <button type="submit">Send message</button>
+        </fieldset>
+        <p id="support-status" role="status"></p>
+      </form>
+      <noscript>Enable JavaScript to send a support message.</noscript>
+    </article>
+  </main>
+  <footer class="site-footer shell">
+    <span>Misfit Development</span>
+  </footer>
+</body>
+</html>
