@@ -14,10 +14,19 @@ The homepage uses grayscale copies of the published [Daisy mark](https://misfitd
 
 The magazine scraps are from the December 1924 issue of [Radio News](https://archive.org/details/radio-news-1924-12), pages 895 and 907.
 
+## GitHub Pages
+
+In the repository's **Settings → Pages**, select **GitHub Actions** as the
+source. GitHub requires an eligible plan to use Pages from a private repository.
+Pull requests targeting `main` or `static-site` run the site checks. Pushes
+to `static-site` run the same checks and publish `public/` to Pages.
+If the `github-pages` environment restricts deployment branches, allow
+`static-site` in its deployment rules.
+
 ## Support and privacy
 
-Publish `public/` with GitHub Pages. The pages are served at `/support/` and
-`/privacy/`. The support page enables submissions once its `data-endpoint`
+The support and privacy pages are served at `support/` and `privacy/` under
+the site URL. The support page enables submissions once its `data-endpoint`
 attribute is set to the deployed Worker URL ending in `/submit`.
 
 The Worker in `support-worker/` uses Cloudflare Email Sending. Cloudflare must
