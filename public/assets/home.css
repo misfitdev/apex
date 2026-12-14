@@ -479,8 +479,7 @@
   content: "";
 }
 
-.lineup h2,
-.flyer-notes h2 {
+.lineup h2 {
   margin: 0;
   font: 700 1.65rem / 1 var(--pen);
 }
@@ -692,8 +691,7 @@
   height: auto;
 }
 
-.act p,
-.flyer-notes p {
+.act p {
   max-width: 39ch;
   margin: 0.4rem 0 0;
   font: 700 clamp(1.1rem, 2.35cqw, 1.38rem) / 1.08 var(--pen);
@@ -734,33 +732,6 @@
 
 .act-gws p {
   margin-top: 0.15rem;
-}
-
-.flyer-notes {
-  position: relative;
-  isolation: isolate;
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  align-items: baseline;
-  padding: 0.92rem var(--paste-gutter) 1.05rem;
-  gap: 0.65rem 1.3rem;
-  color: var(--cutout);
-}
-
-.flyer-notes::before {
-  position: absolute;
-  z-index: -1;
-  inset: -0.22rem 2% -0.1rem 1%;
-  background: var(--grain) repeat, var(--flyer-ink);
-  mask: url("flyer-notes-edge.webp") center / 100% 100% no-repeat;
-  transform: rotate(-1.6deg);
-  content: "";
-}
-
-.flyer-notes h3 {
-  margin: 0;
-  font: 400 clamp(1.38rem, 3.85cqw, 2.35rem) / 1.04 var(--distressed);
-  text-transform: uppercase;
 }
 
 @media (width > 42rem) {
@@ -906,10 +877,6 @@
 }
 
 @media (max-width: 35rem) {
-  .flyer-notes::before {
-    inset-inline-end: -2.5%;
-  }
-
   .flyer-title p {
     margin-top: 0.85rem;
   }
@@ -944,8 +911,7 @@
   }
 
   .flyer-title,
-  .lineup,
-  .flyer-notes {
+  .lineup {
     break-inside: avoid;
   }
 
@@ -973,8 +939,7 @@
     font-size: 2.15rem;
   }
 
-  .act p,
-  .flyer-notes p {
+  .act p {
     font-size: 1.05rem;
   }
 }
